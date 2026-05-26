@@ -206,29 +206,29 @@ python eval/personalization_quality/evaluate.py
 **Step 3 — Store each results.json in compiled results with the metric name:**
 ```cmd
 compiled results/
-├── content_grounding.json     ← pasted from content_grounding/results.json
-├── comprehension_support.json ← pasted from comprehension_support/results.json
-├── feedback_quality.json      ← pasted from feedback_quality/results.json
-├── personalization_quality.json ← pasted from personalization_quality/results.json
+├── content_grounding.json       ← copied from content_grounding/results.json
+├── comprehension_support.json   ← copied from comprehension_support/results.json
+├── feedback_quality.json        ← copied from feedback_quality/results.json
+├── personalization_quality.json ← copied from personalization_quality/results.json
 ```
 
-
-**Step 4 — Convert results to a single excel file:**
+**Step 4 — Convert results to a single Excel file:**
 ```bash
 python eval/compiled results/build_excel.py
 ```
 
-
-**Step 5 — Create a new excel file at for data + results:**
+**Step 5 — Create a new Excel file for data and results:**
 ```cmd
 compiled results\llm_as_a_judge.xlsx
 ```
 
+**Step 6 — Copy the contents of each sheet in eval_dataset.xlsx and eval_result.xlsx into llm_as_a_judge.xlsx**
 
-**Step 6 — Copy and paste all the contents of each sheet in eval_dataset.xlsx and eval_result.xlsx into llm_as_a_judge.xlsx**
-
-
-**Step 6 — Compute the metrics for each metric in each sheet:**
+**Step 7 — Compute the score for each metric:**
+```excel
+=ROUND(COUNTIF({cell_range_of_verdict_column},"Good")/50 * 100, 1)   → For all metrics except comprehension_support
+=ROUND(COUNTIF({cell_range_of_verdict_column},"Good")/51 * 100, 1)   → For comprehension_support (51 pairs)
+```
 
 
 ---
