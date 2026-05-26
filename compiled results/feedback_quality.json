@@ -1,0 +1,252 @@
+[
+  {
+    "pair_id": "001",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides a clear and specific direction for improvement by suggesting the student explore more complex adder architectures such as carry-lookahead adders or ripple-carry adders. This is actionable and relevant for a high-performing student. Criterion 2: The tone is appropriately calibrated to the student's high score, offering praise and encouragement while still providing a targeted suggestion for further study. Both criteria are met."
+  },
+  {
+    "pair_id": "002",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met: The feedback specifically identifies Half Adders as the area for improvement and gives actionable advice—reviewing the fundamental logic, truth table, and practicing implementation problems. Criterion 2 is also met: The tone is encouraging and acknowledges the high score, while still providing a targeted suggestion for further growth. The feedback is both specific and appropriately calibrated to the student's strong performance."
+  },
+  {
+    "pair_id": "003",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides clear and specific direction for improvement by identifying Half Adders as the area needing attention and recommending a review of their truth tables and logic diagrams. This is actionable and not generic. Criterion 2: The tone is encouraging and appropriately calibrated for a high score, offering praise for strengths while gently pointing out a targeted area for further improvement. Both criteria are met."
+  },
+  {
+    "pair_id": "004",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback gives clear, specific directions for improvement: it identifies Full Adders and Half Adders as areas to focus on, and recommends reviewing truth tables, logic diagrams, and the function of carry-in and carry-out signals. Criterion 2 is also met: the tone is encouraging and acknowledges the student's strong performance (85%), while still providing targeted, actionable advice for further improvement. The feedback is neither generic nor overly critical, and is well-calibrated to the student's score."
+  },
+  {
+    "pair_id": "005",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides clear and specific direction for improvement by identifying full adders as the area needing more focus and recommending targeted practice with their logic and truth tables, especially regarding the carry-in bit. Criterion 2: The tone is encouraging and appropriately calibrated for a high score, offering praise for strengths while giving a constructive, actionable suggestion for further improvement. Both criteria are met."
+  },
+  {
+    "pair_id": "006",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback gives clear, specific directions for improvement: it suggests practicing problems on Full Adders, focusing on their construction from Half Adders and their handling of the carry-in bit, and reviewing how different adder designs affect performance in computer architecture. Criterion 2 is also met: the tone is encouraging and positive, appropriate for an 80% score, while still providing targeted, constructive notes on where to focus further study. The feedback is neither generic nor overly critical, and it is well-calibrated to the student's performance."
+  },
+  {
+    "pair_id": "007",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback specifically identifies Full Adders as the area needing improvement and gives clear, actionable advice: review truth tables and logic diagrams, focusing on the carry-in bit. Criterion 2 is also satisfied; the tone is encouraging and acknowledges the student's strong performance, while still providing a targeted suggestion for further improvement. The feedback is both specific and appropriately calibrated to the high score."
+  },
+  {
+    "pair_id": "008",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides clear and specific direction for improvement by suggesting the student explore more complex adder designs, real-world applications, and advanced topics like carry-lookahead and ripple-carry adders. This goes beyond generic praise and gives actionable next steps. Criterion 2: The tone is highly encouraging and appropriately calibrated to the student's excellent score, while still offering targeted notes for further growth. The feedback acknowledges mastery and suggests suitable challenges for continued learning."
+  },
+  {
+    "pair_id": "009",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback gives a specific direction for improvement: reviewing truth tables and logic diagrams for full adders, with a focus on the carry-in bit's effect. Criterion 2 is also met, as the tone is encouraging and acknowledges the high score, while still providing a targeted suggestion for further mastery. The feedback is both actionable and appropriately calibrated to the student's strong performance."
+  },
+  {
+    "pair_id": "010",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback specifically identifies Half Adders as the area needing improvement and gives clear, actionable advice: revisit truth tables and logic diagrams, and practice problems focused on Half Adders. Criterion 2 is also satisfied; the tone is encouraging and acknowledges the student's strong performance, while still providing a targeted suggestion for further improvement, which is appropriate for a high score like 87%."
+  },
+  {
+    "pair_id": "011",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met: The feedback specifically identifies the section on the typical structure of a DR plan as an area for improvement and provides a concrete suggestion—creating a template or outline and filling in key components. This is clear and actionable. Criterion 2 is also met: The tone is encouraging and acknowledges the student's strong performance, while still offering a targeted note for further growth. The feedback is well-calibrated to the high score, balancing praise with constructive advice."
+  },
+  {
+    "pair_id": "012",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific in highlighting the student's strengths, mentioning particular areas such as the structure of a DR plan and types of DR sites. While there are no areas for improvement due to the perfect score, the feedback does provide a clear direction by encouraging the student to move on to more advanced concepts. Criterion 2: The tone is highly encouraging and appropriately celebratory for a perfect score, reinforcing the student's confidence and motivation. The feedback is well-calibrated to the student's performance."
+  },
+  {
+    "pair_id": "013",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback not only acknowledges the student's perfect score but also provides a specific direction for further improvement by suggesting exploration of advanced DR concepts and regulatory compliance requirements. Criterion 2 is also satisfied, as the tone is highly encouraging and celebratory, which is appropriate for a 100% score, while still offering a constructive next step for continued growth."
+  },
+  {
+    "pair_id": "014",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific in highlighting the student's strengths, mentioning particular areas such as identifying the structure of a DR plan and understanding key concepts. However, since the student achieved a perfect score, there are no areas for improvement to address, so the lack of improvement direction is appropriate in this context. Criterion 2: The tone is highly encouraging and celebratory, which is suitable for a perfect score. The feedback is well-calibrated, offering praise and motivation for continued success."
+  },
+  {
+    "pair_id": "015",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback specifically identifies the section on the 7 chapters of an IT Disaster Recovery Plan as an area for improvement and provides actionable advice (reviewing content and purpose, creating a flowchart or summary table). Criterion 2 is also met: the tone is encouraging and acknowledges the high score, while still offering a targeted suggestion for further improvement. The feedback is both specific and appropriately calibrated to the student's strong performance."
+  },
+  {
+    "pair_id": "016",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific, referencing the student's mastery of key areas such as the structure of a DR plan, types of recovery sites, and definitions. It also provides a clear direction for improvement by encouraging the student to explore advanced concepts, which is appropriate given their perfect score. Criterion 2: The tone is highly encouraging and celebratory, which matches the 100% score. It acknowledges the student's achievement while still offering a next step for growth, which is suitable for a high-performing student."
+  },
+  {
+    "pair_id": "017",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides a clear and specific direction for improvement by identifying the structure of a DR plan as the area to focus on and recommending the review of sample DR plans and their common sections. Criterion 2: The tone is encouraging and appropriately calibrated for a 77% score, acknowledging the student's strengths while constructively pointing out where to improve. Both criteria are met."
+  },
+  {
+    "pair_id": "018",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback not only congratulates the student but also provides a specific direction for improvement: seeking out more complex scenarios or case studies to apply their knowledge. Criterion 2 is also satisfied, as the tone is highly encouraging and appropriately celebratory for a perfect score, while still offering a targeted next step to challenge the student further. The feedback is both actionable and well-calibrated to the student's performance."
+  },
+  {
+    "pair_id": "019",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides a clear and specific direction for improvement by suggesting the student explore real-world case studies of successful disaster recovery implementation, which is actionable even for a student who scored perfectly. Criterion 2: The tone is highly encouraging and appropriately calibrated to a perfect score, acknowledging the student's mastery while still offering a constructive next step. Both criteria are met."
+  },
+  {
+    "pair_id": "020",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback goes beyond generic praise and provides a specific direction for improvement: it suggests exploring real-world case studies to deepen understanding and prepare for practical application. Criterion 2 is also satisfied, as the tone is appropriately encouraging for a perfect score, acknowledging mastery while still offering a constructive next step for further growth. The feedback is both actionable and well-calibrated to the student's performance."
+  },
+  {
+    "pair_id": "021",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides clear and specific direction for improvement by suggesting the student explore real-world case studies to deepen their understanding, which is actionable even for a high-performing student. Criterion 2: The tone is highly encouraging and appropriately calibrated to a perfect score, offering praise while still providing a constructive next step. Both criteria are met."
+  },
+  {
+    "pair_id": "022",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides clear and specific direction for improvement by suggesting the student seek out real-world case studies to further their understanding, which is actionable even for a high-performing student. Criterion 2: The tone is highly encouraging and appropriately calibrated to a perfect score, acknowledging mastery while still offering a constructive next step. Both criteria are met."
+  },
+  {
+    "pair_id": "023",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides a clear and specific direction for improvement by suggesting the student seek out real-world case studies and consider more advanced aspects of incident management, which is actionable even for a high-performing student. Criterion 2: The tone is highly encouraging and appropriately calibrated to a perfect score, acknowledging mastery while still offering a constructive next step. Both criteria are met."
+  },
+  {
+    "pair_id": "024",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback specifically identifies 'understanding the specific phases within incident response frameworks' as the area for improvement and provides actionable resources (NIST Incident Response Lifecycle, SANS Incident Handler's Handbook) for targeted review. Criterion 2 is also satisfied: the tone is encouraging and congratulatory, appropriate for a high score, while still offering a precise suggestion for further growth. The feedback is both supportive and constructive, matching the student's strong performance."
+  },
+  {
+    "pair_id": "025",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides a clear and specific direction for improvement by suggesting the student seek out real-world case studies to further their understanding, which is actionable even for a high-performing student. Criterion 2: The tone is highly encouraging and appropriately celebrates the perfect score, while still offering a targeted next step for continued growth. Both criteria are met."
+  },
+  {
+    "pair_id": "026",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback not only congratulates the student but also provides a specific direction for further improvement by suggesting they seek out real-world case studies to deepen their understanding. Criterion 2 is also satisfied, as the tone is highly encouraging and appropriately celebratory for a perfect score, while still offering a constructive next step for continued growth. The feedback is well-calibrated and actionable."
+  },
+  {
+    "pair_id": "027",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides a clear and specific direction for improvement by suggesting the student explore advanced incident response scenarios and real-world case studies, which is actionable and tailored to someone who has already mastered the basics. Criterion 2: The tone is highly encouraging and appropriately calibrated to the student's excellent score, while still offering a constructive next step for further growth. Both criteria are met."
+  },
+  {
+    "pair_id": "028",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides a clear and specific direction for improvement by suggesting the student seek out real-world case studies to further their understanding, which is actionable even for a high-performing student. Criterion 2: The tone is highly encouraging and appropriately celebrates the perfect score, while still offering a constructive next step for continued growth. Both criteria are met."
+  },
+  {
+    "pair_id": "029",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback not only congratulates the student but also provides a specific direction for further improvement by suggesting the exploration of advanced incident response scenarios or case studies. Criterion 2 is also satisfied, as the tone is highly encouraging and appropriately calibrated for a perfect score, while still offering a targeted next step for continued growth. The feedback is both actionable and supportive, matching the student's demonstrated mastery."
+  },
+  {
+    "pair_id": "030",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific, highlighting the student's strengths in creating incident response plans, understanding frameworks and phases, and identifying team types and security incidents. It goes beyond generic praise by referencing particular content areas. Criterion 2: The tone is highly encouraging and appropriately celebratory for a perfect score, while still offering a forward-looking suggestion to continue building on their foundation. Both criteria are met."
+  },
+  {
+    "pair_id": "031",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback specifically identifies 'Process Termination' as the area needing improvement and gives actionable advice by recommending a review of scenarios and system calls related to process termination. This is clear and specific. Criterion 2: The tone is encouraging and congratulatory, which is appropriate for a high score, while still providing a targeted note for further improvement. Both criteria are met."
+  },
+  {
+    "pair_id": "032",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides clear and specific direction for improvement by suggesting the student explore advanced process management techniques and real-world case studies, which is actionable for a high-performing student. Criterion 2: The tone is appropriately encouraging and acknowledges the perfect score, while still offering targeted next steps for further growth. Both criteria are met."
+  },
+  {
+    "pair_id": "033",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback not only acknowledges the student's perfect score but also provides a specific direction for improvement by suggesting the exploration of advanced concepts or real-world applications. Criterion 2 is also satisfied, as the tone is highly encouraging and appropriately celebratory for a perfect score, while still offering a constructive next step for continued growth. The feedback is tailored to the student's demonstrated mastery and does not default to generic praise."
+  },
+  {
+    "pair_id": "034",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific, noting the student's strengths in all key areas of the quiz and suggesting a clear direction for improvement by recommending exploration of advanced topics and real-world applications. Criterion 2: The tone is highly encouraging and appropriately celebratory for a perfect score, while still providing a targeted next step for further growth. Both criteria are met."
+  },
+  {
+    "pair_id": "035",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific in highlighting the student's strengths in particular sections (Atree of processes, Inter-Process Communication, Process Creation, and The Process), and it gives a clear, actionable suggestion to continue periodic review to reinforce knowledge. Criterion 2: The tone is highly encouraging and appropriately calibrated for a high score, offering praise and confidence while still suggesting a next step for continued success. Both criteria are met."
+  },
+  {
+    "pair_id": "036",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides clear and specific direction for improvement by suggesting the student explore more complex scenarios, advanced topics, and real-world operating system implementations. This goes beyond generic praise and gives actionable next steps. Criterion 2: The tone is highly encouraging and appropriately calibrated to a perfect score, acknowledging the student's mastery while motivating further growth. The feedback is both supportive and constructive for a high-achieving student."
+  },
+  {
+    "pair_id": "037",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides clear and specific direction for improvement by suggesting the student explore advanced topics or real-world case studies to deepen their practical knowledge, which is actionable even for a high-performing student. Criterion 2: The tone is highly encouraging and appropriately calibrated to a perfect score, offering praise for strengths and suggesting next steps for continued growth without unnecessary criticism. Both criteria are met."
+  },
+  {
+    "pair_id": "038",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific, mentioning the student's mastery of particular topics (Diagram of Process State, Inter-Process Communication, Process State, and Process Creation) and suggests a clear direction for improvement by recommending exploration of advanced topics or real-world case studies. Criterion 2: The tone is highly encouraging and appropriately calibrated for a perfect score, offering praise and constructive next steps without unnecessary criticism. Both criteria are met."
+  },
+  {
+    "pair_id": "039",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met because the feedback not only acknowledges the student's strengths but also provides a specific direction for improvement by suggesting exploration of advanced topics like scheduling algorithms and real-time operating systems. Criterion 2 is also satisfied: the tone is highly encouraging and appropriately calibrated to the student's excellent score, while still offering a constructive next step for further growth. The feedback is both actionable and tailored to the student's demonstrated level of mastery."
+  },
+  {
+    "pair_id": "040",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides clear and specific direction for improvement by suggesting the student explore real-world examples of process management concepts in operating systems, which is actionable even for a high-performing student. Criterion 2: The tone is appropriately calibrated for a perfect score, offering encouragement and recognition of the student's achievement while still providing a constructive next step. Both criteria are met."
+  },
+  {
+    "pair_id": "041",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides clear and specific direction for improvement by suggesting the student explore advanced topics or real-world case studies, which is actionable and tailored to someone who has mastered the basics. Criterion 2: The tone is highly encouraging and appropriately calibrated to the student's near-perfect score, offering praise while still providing a constructive next step. Both criteria are met."
+  },
+  {
+    "pair_id": "042",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback provides clear and specific direction for improvement by suggesting the student explore more advanced software engineering topics or real-world case studies, which is actionable for a high-performing student. Criterion 2: The tone is appropriately encouraging and acknowledges the perfect score, while still offering a constructive next step for continued growth. Both criteria are met."
+  },
+  {
+    "pair_id": "043",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific, highlighting particular strengths such as differentiating Computer Science from Software Engineering and understanding key terms. Since the student achieved a perfect score, there are no areas for improvement, and the feedback appropriately notes this. Criterion 2: The tone is highly encouraging and congratulatory, which is suitable for a perfect score. The feedback motivates the student to continue their strong performance and suggests readiness for advanced topics, which is appropriate calibration."
+  },
+  {
+    "pair_id": "044",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific, referencing the student's strengths in differentiating Computer Science from Software Engineering, understanding course contents, and defining key terms. It also provides a clear direction for further improvement by suggesting the student explore advanced topics or real-world case studies. Criterion 2: The tone is highly encouraging and appropriately calibrated for a perfect score, offering praise while still providing a constructive next step. Both criteria are met."
+  },
+  {
+    "pair_id": "045",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific, referencing the student's strengths in distinguishing Computer Science from Software Engineering, understanding software's importance, and recognizing software components. While it does not provide improvement directions (since the student scored 100%), it appropriately notes there were no weak sections. Criterion 2: The tone is highly encouraging and congratulatory, which is suitable for a perfect score. The feedback is well-calibrated, motivating the student to continue their strong performance. Both criteria are met."
+  },
+  {
+    "pair_id": "046",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific, referencing the student's mastery of particular topics (distinctions between Computer Science and Software Engineering, course contents, etc.) and suggests a clear direction for improvement by encouraging the student to explore more advanced principles in future modules. Criterion 2: The tone is highly encouraging and celebratory, which is appropriate for a perfect score, while still providing a targeted note about continuing to build on this foundation. Both criteria are met."
+  },
+  {
+    "pair_id": "047",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific, referencing the student's strengths in distinguishing between Computer Science and Software Engineering, understanding key definitions, and grasping the composition of modern software. It also notes that no weak sections were identified, which is appropriate for a perfect score. Criterion 2: The tone is highly encouraging and congratulatory, which matches the 100% score. It also provides a forward-looking suggestion to continue building on this foundation, which is suitable for a high-performing student. Both criteria are met."
+  },
+  {
+    "pair_id": "048",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback is specific, noting the student's strengths in distinguishing between Computer Science and Software Engineering, and understanding foundational elements. It also provides a clear direction for improvement by suggesting the student seek out more complex case studies to deepen practical understanding. Criterion 2: The tone is highly encouraging and appropriately celebratory for a perfect score, while still offering a constructive next step for further growth. Both criteria are met."
+  },
+  {
+    "pair_id": "049",
+    "verdict": "Good",
+    "reasoning": "Criterion 1: The feedback identifies specific areas for improvement—the definition of software engineering and the components of modern software—and gives actionable advice to revisit readings and seek examples, which is clear and specific. Criterion 2: The tone is encouraging, acknowledging the student's strengths while constructively pointing out areas for growth. Given the mid-range score, the feedback is appropriately balanced between encouragement and direction. Both criteria are met."
+  },
+  {
+    "pair_id": "050",
+    "verdict": "Good",
+    "reasoning": "Criterion 1 is met: The feedback specifically identifies that the student should focus on the distinctions between Computer Science and Software Engineering, as well as the composition of modern software, and suggests concrete actions such as reviewing lecture slides and readings. Criterion 2 is also met: With a score of 71.5%, the tone is encouraging but also constructively points out areas for improvement, which is appropriate for a mid-to-high score. The feedback is neither overly generic nor too harsh, and it provides actionable next steps."
+  }
+]

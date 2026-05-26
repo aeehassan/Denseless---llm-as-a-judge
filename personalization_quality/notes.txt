@@ -1,0 +1,12 @@
+## Evaluation Scenario — Personalization Quality
+
+**Topic:** Disaster Recovery Plan (Cybersecurity)
+**Student:** A single student with the following LTM profile:
+
+---
+
+**LTM Memory 1:** The student dislikes analogies and finds them condescending. They prefer straight to the point, technical explanations without illustrative comparisons.
+
+**LTM Memory 2:** The student prefers concise responses. They get disengaged when answers are padded with background context they did not ask for.
+
+**LTM Memory 3:** The student consistently confuses RTO (Recovery Time Objective) and RPO (Recovery Point Objective). They have mixed them up across multiple past interactions.
